@@ -1,0 +1,70 @@
+═══════════════════════════════════════════════════════════
+  🎂 BOLOS E DOCES DEIIA CAKES - SITE PRONTO! 🎂
+═══════════════════════════════════════════════════════════
+
+✅ TUDO ESTÁ PRONTO PARA COLOCAR ONLINE!
+
+📂 ARQUIVOS INCLUÍDOS:
+   ✓ 9 fotos de bolos (bolo1.jpg até bolo10.jpg)
+   ✓ Favicon personalizado (ícone de bolo)
+   ✓ Botões flutuantes WhatsApp e Instagram
+   ✓ Mapa integrado do Google
+   ✓ Design responsivo (celular e computador)
+   ✓ Informações de curso de confeitaria
+   ✓ Todos os contatos corretos
+
+📱 CONTATOS NO SITE:
+   • WhatsApp Pedidos: (19) 99799-0976
+   • WhatsApp Curso: (19) 99930-9131
+   • Email: gdbp2513@gmail.com
+   • Instagram: @deiia_cakes
+
+🚀 PRÓXIMOS PASSOS:
+
+1. CRIAR CONTA NO GITHUB
+   → https://github.com/signup
+   → Escolha um nome de usuário (ex: deiacakes)
+
+2. CRIAR REPOSITÓRIO
+   → https://github.com/new
+   → Nome: bolos-deiia-cakes
+   → Marcar como "Public"
+
+3. ENVIAR CÓDIGO (copie e cole no PowerShell):
+
+   git remote add origin https://github.com/SEU-USUARIO/bolos-deiia-cakes.git
+   git branch -M main
+   git push -u origin main
+
+   (Substitua SEU-USUARIO pelo seu usuário do GitHub)
+
+4. PUBLICAR ONLINE (GRÁTIS):
+
+   Opção A - Vercel (mais rápido):
+   → https://vercel.com/signup
+   → Login com GitHub
+   → Importar projeto "bolos-deiia-cakes"
+   → Deploy!
+
+   Opção B - Netlify:
+   → https://app.netlify.com
+   → Import from GitHub
+   → Selecionar "bolos-deiia-cakes"
+   → Deploy!
+
+═══════════════════════════════════════════════════════════
+
+📖 DOCUMENTAÇÃO COMPLETA:
+   Abra o arquivo: COMO-PUBLICAR.md
+
+🌐 SEU SITE FICARÁ ONLINE EM:
+   • Vercel: https://bolos-deiia-cakes.vercel.app
+   • Netlify: https://bolos-deiia-cakes.netlify.app
+
+⏱️ TEMPO ESTIMADO: 10-15 minutos
+
+💡 DICA: Use o token do GitHub como senha quando pedir!
+
+═══════════════════════════════════════════════════════════
+          BOA SORTE! SEU SITE FICARÁ INCRÍVEL! 🎉
+═══════════════════════════════════════════════════════════

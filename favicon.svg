@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Fundo circular rosa -->
+  <circle cx="256" cy="256" r="256" fill="#ff6b9d"/>
+  
+  <!-- Camada de bolo inferior -->
+  <ellipse cx="256" cy="350" rx="180" ry="40" fill="#c44569"/>
+  <rect x="76" y="310" width="360" height="40" fill="#e85d8a"/>
+  <ellipse cx="256" cy="310" rx="180" ry="40" fill="#ff8db3"/>
+  
+  <!-- Camada de bolo média -->
+  <ellipse cx="256" cy="270" rx="140" ry="30" fill="#c44569"/>
+  <rect x="116" y="240" width="280" height="30" fill="#e85d8a"/>
+  <ellipse cx="256" cy="240" rx="140" ry="30" fill="#ff8db3"/>
+  
+  <!-- Camada de bolo superior -->
+  <ellipse cx="256" cy="200" rx="100" ry="25" fill="#c44569"/>
+  <rect x="156" y="175" width="200" height="25" fill="#e85d8a"/>
+  <ellipse cx="256" cy="175" rx="100" ry="25" fill="#ff8db3"/>
+  
+  <!-- Cobertura/Glacê -->
+  <path d="M 156 175 Q 180 165 206 170 Q 230 175 256 168 Q 282 175 306 170 Q 330 165 356 175" 
+        fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Cereja no topo -->
+  <circle cx="256" cy="150" r="15" fill="#dc2743"/>
+  <ellipse cx="256" cy="148" rx="8" ry="6" fill="#ff4d6d"/>
+  
+  <!-- Estrelas/brilhos decorativos -->
+  <circle cx="180" cy="120" r="4" fill="#ffffff" opacity="0.8"/>
+  <circle cx="330" cy="130" r="3" fill="#ffffff" opacity="0.8"/>
+  <circle cx="150" cy="200" r="3" fill="#ffffff" opacity="0.8"/>
+  <circle cx="360" cy="220" r="4" fill="#ffffff" opacity="0.8"/>
+</svg>
